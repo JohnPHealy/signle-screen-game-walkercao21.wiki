@@ -1,0 +1,6 @@
+Assets used: 
+Platformer Pack Redux: https://www.kenney.nl/assets/platformer-pack-redux
+Customizable skybox: https://assetstore.unity.com/packages/2d/textures-materials/sky/customizable-skybox-174576
+
+
+For my level, I went with a basic platformer on floating islands. The player must work their way up the islands to reach the exit at the end. Along the way, the player will encounter enemies that will act as an obstacle to the player. these enemies use box colliders to patrol certain areas and not stray out of that spot. The player is unable to kill these enemies but to make up for this they are placed in ways that make it easier to go around them. When the player is hit by an enemy there is a script that will respawn the player back in at the start. to add further challenge I added spikes that use the same hit script as enemies and will respawn the player if they hit them. as the player progresses they will find a ladder that will move them up as they stand on it. there are also two areas that share the elevator code but will act as a spot that will push the player or lift them if they stand in it. In the level, there are pools of water that will cause the player up and down at the top of it. 
